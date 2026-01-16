@@ -4727,9 +4727,11 @@ const questionsData = [
     "correctAnswer": "c",
     "explanation": "'Playing' must be replaced with 'playful' as we need to use a predicative adjective: These adjectives come after linking verbs (e.g., \"be,\" \"become,\" \"seem\") and describe the subject of the sentence. Hence, 'discusses is funny, playful' is the most appropriate answer."
   },
-  {
+ tack we have ever seen.\""
+    },
+   {
     "questionNo": "Q.428",
-    "question": "Identify the segment that contains a grammatical error. If there is no error, select 'No error' The police released a statement saying, / "This was one of the most vicious/ attack we have ever seen."",
+    "question": "Identify the segment that contains a grammatical error. If there is no error, select 'No error' The police released a statement saying, / \"This was one of the most vicious/ attack we have ever seen.\"",
     "options": {
       "a": "No error",
       "b": "The police released a statement saying,",
@@ -8088,5 +8090,6 @@ const questionsData = [
     "explanation": "Dare means to challenge someone for something. According to the context of the sentence, we have to show the inability of the person to see and for ability/inability, we will use 'can' and not dare. Hence, 'cannot read' will be the correct sentence structure."
   }
 ];
+
 
 export default questionsData;
